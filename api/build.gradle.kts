@@ -65,7 +65,7 @@ kotlin {
 		jvmMain.dependencies {
 			api("org.jetbrains.exposed:exposed-jdbc:1.5.1")
 			api("org.slf4j:slf4j-api:2.0.20")
-			api("com.google.guava:guava:33.7.1-jre")
+			api("com.google.guava:guava:33.7.2-jre")
 			implementation("com.google.auto.service:auto-service-annotations:1.1.1")
 			implementation("io.github.java-diff-utils:java-diff-utils:4.17")
 		}

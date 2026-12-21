@@ -98,7 +98,7 @@ dependencies {
 	
 	implementation("com.github.docker-java:docker-java-core:3.7.1")
 	implementation("com.github.docker-java:docker-java-transport-httpclient5:3.7.1")
-	implementation("org.apache.httpcomponents.client5:httpclient5:5.6.5")
+	implementation("org.apache.httpcomponents.client5:httpclient5:5.7")
 	implementation("org.apache.httpcomponents.core5:httpcore5:5.4.4")
 	implementation("org.apache.httpcomponents.core5:httpcore5-h2:5.4.4")
 	implementation("org.bouncycastle:bcpkix-jdk18on:1.86")
@@ -110,7 +110,7 @@ dependencies {
 	implementation("tools.jackson.core:jackson-databind:3.2.3")
 	
 	implementation("com.github.ben-manes.caffeine:caffeine:3.3.0")
-	implementation("com.google.guava:guava:33.7.1-jre")
+	implementation("com.google.guava:guava:33.7.2-jre")
 	implementation("com.ibm.icu:icu4j:78.3")
 	implementation("io.insert-koin:koin-core:4.2.2")
 	implementation("io.github.java-diff-utils:java-diff-utils:4.17")
